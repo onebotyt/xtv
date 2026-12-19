@@ -16,8 +16,8 @@ android {
 
         // Default PC bridge IP on the user's LAN (editable inside the app UI)
         buildConfigField("String", "DEFAULT_BRIDGE_URL", "\"http://192.168.1.12:8765\"")
-        // Set to your GitHub repo once created, e.g. "onebotyt/xstream-tv-launcher"
-        buildConfigField("String", "GITHUB_REPO", "\"onebotyt/xstream-tv-launcher\"")
+        // GitHub repo used for wireless OTA APK updates
+        buildConfigField("String", "GITHUB_REPO", "\"onebotyt/xtv\"")
     }
 
     buildTypes {
